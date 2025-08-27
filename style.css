@@ -1,0 +1,150 @@
+:root {
+    --cor1: #F6F6F6;
+    --cor2: #2A232A;
+    --font-OpenSans: "Open Sans", sans-serif;
+    --font-LuckiestGuy: "Luckiest Guy", cursive;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    color: var(--cor2);
+    background-color: white;
+    font-family: var(--font-OpenSans);
+    font-size: 1rem;
+    overflow-x: hidden;
+}
+header, section, #tecnologia, footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+header {
+    min-height: 450px;
+    background: url('images/PlanoDeFundoHeader.png') no-repeat center center/cover;
+    color: white;
+    flex-direction: column;
+    text-align: center;
+    padding: 24px;
+}
+h1 {
+    font-family: var(--font-LuckiestGuy);
+    font-size: 3.5rem;
+    font-weight: normal;
+    text-shadow: 3px 3px 7px rgba(39, 39, 39, 0.595);
+}
+header p {
+    margin: 24px 0;
+    max-width: 757px;
+}
+.button a {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    border: 1px solid rgba(83, 81, 81, 0.548);
+    border-radius: 28px;
+    box-shadow: 3px 3px 7px rgba(39, 39, 39, 0.595);
+    padding: 10px 23.5px;
+    font-weight: bold;
+}
+.windows {
+    background-color: white;
+    color: var(--cor2);
+    margin: 0 16px 16px 0px;
+}
+.windows:hover{
+    background-color: var(--cor2);
+    color: white;
+}
+.discord {
+    background-color: var(--cor2);
+    color: white;
+}
+.discord:hover{
+    background-color: white;
+    color: var(--cor2);
+}
+picture img {
+    max-width: 100%;
+    height: auto;
+}
+main p {
+    margin: 16px 0;
+}
+section {
+    padding: 40px 24px;
+}
+section:nth-child(even) {
+    background-color: var(--cor1);
+}
+h2 {
+    font-size: 2.5rem;
+}
+.conteudo {
+    max-width: 351px;
+}
+picture {
+    margin: 0 16px;
+}
+#tecnologia {
+    flex-direction: column;
+    width: 100%;
+}
+#tecnologia h2 {
+    font-family: var(--font-LuckiestGuy);
+    font-weight: normal;
+    text-align: center;
+}
+#tecnologia p {
+    max-width: 802px;
+}
+footer {
+    height: 125px;
+    background-color: var(--cor2);
+}
+
+@media screen and (max-width: 768px) {
+    h1, #tecnologia h2 {
+        font-size: 2rem;
+    }
+    h2 {
+        font-size: 1.5rem;
+        text-align: center;
+        margin: 27px 0;
+    }
+    header {
+        text-align: start;
+        align-items: start;
+        min-height: 505px;
+    }
+    section {
+        flex-direction: column;
+    }
+    .voz{
+        flex-direction: column-reverse;
+    }
+    .conteudo {
+        max-width: 70%;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .conteudo {
+        max-width: 100%;
+        text-align: start;
+    }
+    h2 {
+        text-align: start;
+    }
+    .button {
+        flex-direction: column;
+    }
+    .button a {
+        width: 100%;
+        padding: 16px 20px;
+    }
+}
